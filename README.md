@@ -4,7 +4,7 @@
 [![Core verification](https://github.com/AbdGhni/MedMLOps/actions/workflows/core-ci.yml/badge.svg?branch=main)](https://github.com/AbdGhni/MedMLOps/actions/workflows/core-ci.yml)
 [![Legacy reference](https://github.com/AbdGhni/MedMLOps/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AbdGhni/MedMLOps/actions/workflows/ci.yml)
 
-**Synthetic data only Ã‚Â· Not clinically validated Ã‚Â· Not production-cleared.**
+**Synthetic data only · Not clinically validated · Not production-cleared.**
 
 This is an independently initialized, privacy-sanitized public source snapshot.
 Historical local evidence is retained with personal paths and private revision
@@ -131,8 +131,8 @@ schema checks gate loading. Both algorithms use non-executable numeric JSON;
 the MLflow pyfunc flavor uses the trusted installed loader, without model pickle.
 The API's PostgreSQL role cannot deploy or rewrite audit history.
 
-The simulated quality thresholds are AUC ÃƒÂ¢Ã¢â‚¬Â°Ã‚Â¥ .78, sensitivity ÃƒÂ¢Ã¢â‚¬Â°Ã‚Â¥ .75, specificity
-ÃƒÂ¢Ã¢â‚¬Â°Ã‚Â¥ .40, Brier ÃƒÂ¢Ã¢â‚¬Â°Ã‚Â¤ .20 and train/serve error ÃƒÂ¢Ã¢â‚¬Â°Ã‚Â¤ 1e-12. The 4,000-subject fixture uses
+The simulated quality thresholds are AUC ≥ .78, sensitivity ≥ .75, specificity
+≥ .40, Brier ≤ .20 and train/serve error ≤ 1e-12. The 4,000-subject fixture uses
 disjoint 60/20/20 partitions and train-only cross-validation/scaling. LR is selected
 by validation ROC-AUC; its held-out AUC is .86698 versus RF .83770. These are
 synthetic exercise results, not evidence of medical performance.
@@ -185,7 +185,7 @@ are absent. `compose.yaml` and the Dockerfile now deploy the target stack.
 - [Data contract](docs/data-contract-v2.md), [regulatory boundary](docs/validation/regulatory-boundary.md)
 - [Portfolio description](docs/portfolio-draft.md), [backlog](docs/Tickets.md), [progress](docs/Progress.md)
 - [Recruiter overview](docs/portfolio/PROJECT_OVERVIEW.md), [technical deep dive](docs/portfolio/TECHNICAL_DEEP_DIVE.md), [architecture decisions](docs/portfolio/ARCHITECTURE_DECISIONS.md)
-- [5ÃƒÂ¢Ã¢â€šÂ¬Ã¢â‚¬Å“10 minute demo](docs/portfolio/DEMO_SCRIPT.md), [30 interview questions](docs/portfolio/INTERVIEW_QA.md), [CV bullets](docs/portfolio/CV_BULLETS.md), [limitations](docs/portfolio/LIMITATIONS.md)
+- [5–10 minute demo](docs/portfolio/DEMO_SCRIPT.md), [30 interview questions](docs/portfolio/INTERVIEW_QA.md), [CV bullets](docs/portfolio/CV_BULLETS.md), [limitations](docs/portfolio/LIMITATIONS.md)
 - [Release candidate](docs/validation/phase5/RELEASE_CANDIDATE.md), [license inventory](docs/validation/phase5/LICENSE_REVIEW.md), [GitHub setup](docs/validation/phase5/GITHUB_READINESS.md)
 
 ## Roadmap
